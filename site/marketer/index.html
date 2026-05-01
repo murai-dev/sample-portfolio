@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>田所 雄太 | マーケター・マーケティングコンサルタント</title>
+  <meta name="description" content="SNS広告・コンテンツマーケティング・データ分析で成果をつなぐフリーランスマーケター">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="#top" class="logo">Yuta Tadokoro</a>
+        <button class="menu-btn" id="menuBtn" aria-label="メニューを開く" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="nav" id="nav" aria-hidden="true">
+          <ul>
+            <li><a href="#about">プロフィール</a></li>
+            <li><a href="#services">対応業務</a></li>
+            <li><a href="#works">実績・数値</a></li>
+            <li><a href="#cases">ケーススタディ</a></li>
+            <li><a href="#contact" class="nav-cta">相談する</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="hero-stripe" aria-hidden="true"></div>
+    <div class="container">
+      <div class="hero-inner">
+        <p class="hero-eyebrow">Freelance Marketer</p>
+        <h1 class="hero-title">課題から施策まで、<br>成果につながる<br>マーケティングを設計します。</h1>
+        <p class="hero-lead">広告運用・コンテンツ・SEO・データ分析をひとりで回せるマーケター。<br>施策の実行だけでなく、戦略設計から数値改善まで一気通貫で対応します。</p>
+        <div class="hero-cta">
+          <a href="#cases" class="btn btn--primary">ケーススタディを見る</a>
+          <a href="#contact" class="btn btn--ghost">まずは相談する</a>
+        </div>
+      </div>
+      <div class="hero-kpi-panel reveal">
+        <div class="kpi-item">
+          <span class="kpi-n">8<small>年+</small></span>
+          <span class="kpi-l">マーケ実務経験</span>
+        </div>
+        <div class="kpi-item">
+          <span class="kpi-n">40<small>社+</small></span>
+          <span class="kpi-l">支援実績</span>
+        </div>
+        <div class="kpi-item">
+          <span class="kpi-n">¥2億<small>+</small></span>
+          <span class="kpi-l">広告運用予算実績</span>
+        </div>
+        <div class="kpi-item">
+          <span class="kpi-n">平均<br>+38%</span>
+          <span class="kpi-l">CVR改善率</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-label">About</p>
+        <h2 class="section-title">プロフィール</h2>
+      </div>
+      <div class="about-inner">
+        <div class="about-img reveal">
+          <div class="img-placeholder"><span>Photo</span></div>
+        </div>
+        <div class="about-body reveal" data-delay="1">
+          <p class="about-name">田所 雄太<span class="about-name-en"> / Yuta Tadokoro</span></p>
+          <p class="about-role">フリーランスマーケター・マーケティングコンサルタント</p>
+          <p class="about-text">事業会社のマーケティング部門・広告代理店を経て、2021年よりフリーランスとして独立。BtoB SaaS・D2C ECを中心に、広告運用からコンテンツ設計・SEO・データ基盤構築まで一気通貫で対応しています。</p>
+          <p class="about-text">「施策の実行より、課題の言語化が先」という姿勢で、ヒアリングと数値分析から本質的な改善ポイントを特定し、限られたリソースで最大の成果を引き出すことを得意としています。</p>
+          <div class="skills-block">
+            <h3 class="skills-title">得意領域</h3>
+            <ul class="skill-tags">
+              <li class="skill-tag">SNS広告運用</li>
+              <li class="skill-tag">Google / Meta Ads</li>
+              <li class="skill-tag">SEO</li>
+              <li class="skill-tag">コンテンツマーケ</li>
+              <li class="skill-tag">LPO / CRO</li>
+              <li class="skill-tag">GA4 分析</li>
+              <li class="skill-tag">データドリブン改善</li>
+              <li class="skill-tag">BtoB マーケ</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section section--light" id="services">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-label">Services</p>
+        <h2 class="section-title">対応業務</h2>
+        <p class="section-desc">マーケティング全体を俯瞰しながら、課題に応じた施策を実行します。</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal" data-delay="1">
+          <div class="service-num">01</div>
+          <h3 class="service-name">広告運用（Google / Meta / LINE）</h3>
+          <p class="service-desc">キャンペーン設計から入稿・日次最適化・月次レポートまで。CPA改善を目標に、クリエイティブと入札を継続的に改善します。</p>
+          <p class="service-fee">月額 ¥150,000〜</p>
+        </div>
+        <div class="service-card reveal" data-delay="2">
+          <div class="service-num">02</div>
+          <h3 class="service-name">コンテンツマーケティング設計</h3>
+          <p class="service-desc">メディア戦略・記事企画・SEO設計・KPI設定まで。外部ライターとの連携も含めた運用体制の構築も対応します。</p>
+          <p class="service-fee">月額 ¥120,000〜</p>
+        </div>
+        <div class="service-card reveal" data-delay="3">
+          <div class="service-num">03</div>
+          <h3 class="service-name">マーケティング戦略コンサル</h3>
+          <p class="service-desc">顧客獲得の全体設計・予算配分・チャネル選定・数値目標の設定。スポット相談から継続支援まで柔軟に対応します。</p>
+          <p class="service-fee">スポット ¥50,000〜</p>
+        </div>
+        <div class="service-card reveal" data-delay="1">
+          <div class="service-num">04</div>
+          <h3 class="service-name">LP制作・CRO支援</h3>
+          <p class="service-desc">コンバージョン改善を目的としたLP構成・コピーライティング・A/Bテスト設計。ヒートマップ・ユーザーテストも活用します。</p>
+          <p class="service-fee">¥200,000〜</p>
+        </div>
+        <div class="service-card reveal" data-delay="2">
+          <div class="service-num">05</div>
+          <h3 class="service-name">GA4 / データ分析・レポーティング</h3>
+          <p class="service-desc">GA4の設計・計測設定から、データポータルを使った分析ダッシュボードの構築。意思決定に使えるレポートを設計します。</p>
+          <p class="service-fee">¥80,000〜</p>
+        </div>
+        <div class="service-card reveal" data-delay="3">
+          <div class="service-num">06</div>
+          <h3 class="service-name">マーケター育成・チーム支援</h3>
+          <p class="service-desc">社内マーケターのスキルアップ支援・評価設計・採用面接同席。「内製化できる組織」をゴールとした伴走支援も行います。</p>
+          <p class="service-fee">月額 ¥80,000〜</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works / Numbers -->
+  <section class="section section--accent" id="works">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-label section-label--light">Works &amp; Numbers</p>
+        <h2 class="section-title section-title--light">実績・数値</h2>
+      </div>
+      <div class="numbers-grid">
+        <div class="number-card reveal" data-delay="1">
+          <span class="num-value">+142%</span>
+          <span class="num-label">SaaS広告のCV数増加</span>
+          <span class="num-context">Google Ads 3ヶ月改善</span>
+        </div>
+        <div class="number-card reveal" data-delay="2">
+          <span class="num-value">-38%</span>
+          <span class="num-label">EC広告のCPA改善</span>
+          <span class="num-context">Meta Ads 4ヶ月運用</span>
+        </div>
+        <div class="number-card reveal" data-delay="3">
+          <span class="num-value">82万</span>
+          <span class="num-label">月間オーガニック流入</span>
+          <span class="num-context">コンテンツ1年間積み上げ</span>
+        </div>
+        <div class="number-card reveal" data-delay="1">
+          <span class="num-value">+67%</span>
+          <span class="num-label">LPのCVR改善</span>
+          <span class="num-context">ファーストビュー改修+A/Bテスト</span>
+        </div>
+      </div>
+
+      <div class="campaign-list reveal">
+        <h3 class="campaign-list-title">主な支援カテゴリー</h3>
+        <div class="campaign-grid">
+          <div class="campaign-item">
+            <span class="campaign-icon">🎯</span>
+            <span class="campaign-name">BtoB SaaSマーケ<br><small>5社</small></span>
+          </div>
+          <div class="campaign-item">
+            <span class="campaign-icon">🛒</span>
+            <span class="campaign-name">D2C EC<br><small>8社</small></span>
+          </div>
+          <div class="campaign-item">
+            <span class="campaign-icon">📱</span>
+            <span class="campaign-name">アプリマーケ<br><small>4社</small></span>
+          </div>
+          <div class="campaign-item">
+            <span class="campaign-icon">🏢</span>
+            <span class="campaign-name">BtoB採用マーケ<br><small>6社</small></span>
+          </div>
+          <div class="campaign-item">
+            <span class="campaign-icon">📚</span>
+            <span class="campaign-name">EdTech / 教育<br><small>3社</small></span>
+          </div>
+          <div class="campaign-item">
+            <span class="campaign-icon">🏥</span>
+            <span class="campaign-name">ヘルスケア<br><small>4社</small></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cases -->
+  <section class="section" id="cases">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-label">Case Study</p>
+        <h2 class="section-title">ケーススタディ</h2>
+      </div>
+
+      <div class="case reveal">
+        <div class="case-header">
+          <div class="case-header-left">
+            <span class="case-tag">BtoB SaaS</span>
+            <span class="case-num">Case 01</span>
+          </div>
+          <h3 class="case-title">SaaSプロダクトのGoogle広告運用改善とリード獲得コスト削減</h3>
+        </div>
+        <div class="case-body">
+          <dl class="case-meta-grid">
+            <div><dt>クライアント</dt><dd>中小企業向けクラウド会計SaaS</dd></div>
+            <div><dt>依頼内容</dt><dd>既存広告の運用改善・月次レポート体制の整備</dd></div>
+            <div><dt>担当範囲</dt><dd>Google Ads 運用・LP改修提案・KPI設計</dd></div>
+            <div><dt>期間</dt><dd>3ヶ月（月次契約）</dd></div>
+          </dl>
+          <div class="case-two-col">
+            <div class="case-block">
+              <h4>課題</h4>
+              <p>既存の広告は「無料トライアル登録」をCVとして設定していたが、CVRが0.8%と低迷。クリック単価も上昇傾向にあり、リード獲得コストが目標の2倍近い水準だった。社内にレポートを読める人材がおらず、改善サイクルも機能していなかった。</p>
+            </div>
+            <div class="case-block">
+              <h4>アプローチ</h4>
+              <p>まずGA4とSalesforceを連携させた顧客データを元に、CVした見込み顧客の属性を分析。「従業員数10〜50名の経理担当者」が最もLTVが高いと判明したため、ターゲティングをこのセグメントに絞り直した。同時にLPのファーストビューを競合比較から実績訴求に変更し、CTA文言もA/Bテストを実施。月次では数値レポートをSlack共有に切り替え、担当者への説明コストを削減した。</p>
+            </div>
+          </div>
+          <div class="case-result-bar">
+            <h4>成果</h4>
+            <div class="bar-chart">
+              <div class="bar-row">
+                <span class="bar-label">CVR</span>
+                <div class="bar-track"><div class="bar-fill" style="--w:85%"><span>0.8% → 2.3%（+188%）</span></div></div>
+              </div>
+              <div class="bar-row">
+                <span class="bar-label">CPA</span>
+                <div class="bar-track"><div class="bar-fill bar-fill--green" style="--w:63%"><span>¥22,000 → ¥9,800（-55%）</span></div></div>
+              </div>
+              <div class="bar-row">
+                <span class="bar-label">月間CV数</span>
+                <div class="bar-track"><div class="bar-fill" style="--w:100%"><span>18件 → 67件（+272%）</span></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="case reveal">
+        <div class="case-header">
+          <div class="case-header-left">
+            <span class="case-tag">D2C EC</span>
+            <span class="case-num">Case 02</span>
+          </div>
+          <h3 class="case-title">スキンケアD2CブランドのコンテンツSEO戦略立案と実行</h3>
+        </div>
+        <div class="case-body">
+          <dl class="case-meta-grid">
+            <div><dt>クライアント</dt><dd>女性向けスキンケアD2Cブランド</dd></div>
+            <div><dt>依頼内容</dt><dd>有料広告依存体質からの脱却・オーガニック流入強化</dd></div>
+            <div><dt>担当範囲</dt><dd>SEO戦略・コンテンツ設計・記事ディレクション・KPI管理</dd></div>
+            <div><dt>期間</dt><dd>12ヶ月</dd></div>
+          </dl>
+          <div class="case-two-col">
+            <div class="case-block">
+              <h4>課題</h4>
+              <p>売上の70%が有料SNS広告に依存しており、CPAの上昇とともに利益率が悪化。オーガニック流入はほぼゼロで、ブランド認知度も低い状態。社内にコンテンツ担当者がおらず、ゼロからの立ち上げが必要だった。</p>
+            </div>
+            <div class="case-block">
+              <h4>アプローチ</h4>
+              <p>まず競合ブランドのコンテンツ調査と検索ボリューム分析を実施。「悩み解決型」と「成分説明型」の2軸でコンテンツを設計し、月4〜6本のペースで外部ライターを管理しながら制作。内部リンク設計・見出し構造・E-E-A-T対応も徹底。6ヶ月後にサイト全体の構造を見直し、商品ページとの連携導線を強化した。</p>
+            </div>
+          </div>
+          <div class="case-result-bar">
+            <h4>成果（12ヶ月後）</h4>
+            <div class="bar-chart">
+              <div class="bar-row">
+                <span class="bar-label">オーガニック流入</span>
+                <div class="bar-track"><div class="bar-fill" style="--w:100%"><span>月1,200 → 38,000（+3,067%）</span></div></div>
+              </div>
+              <div class="bar-row">
+                <span class="bar-label">広告依存比率</span>
+                <div class="bar-track"><div class="bar-fill bar-fill--green" style="--w:43%"><span>70% → 42%（-28pt）</span></div></div>
+              </div>
+              <div class="bar-row">
+                <span class="bar-label">ECの売上成長</span>
+                <div class="bar-track"><div class="bar-fill" style="--w:78%"><span>前年比 +94%</span></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section section--light" id="contact">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-label">Contact</p>
+        <h2 class="section-title">まずは相談する</h2>
+        <p class="section-desc">マーケティングの課題感がある方、まずはお気軽にご相談ください。<br>初回30分のオンライン相談は無料です（サンプル設定）。</p>
+      </div>
+      <form class="contact-form reveal" onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">お名前 <span class="required">*</span></label>
+            <input type="text" id="name" name="name" placeholder="田中 一郎" required>
+          </div>
+          <div class="form-group">
+            <label for="company">会社名</label>
+            <input type="text" id="company" name="company" placeholder="株式会社〇〇">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">メールアドレス <span class="required">*</span></label>
+          <input type="email" id="email" name="email" placeholder="example@company.com" required>
+        </div>
+        <div class="form-group">
+          <label for="budget">月額予算感</label>
+          <select id="budget" name="budget">
+            <option value="">選択してください</option>
+            <option>〜50万円/月</option>
+            <option>50〜100万円/月</option>
+            <option>100〜300万円/月</option>
+            <option>300万円/月〜</option>
+            <option>スポット（単発）</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">ご相談内容 <span class="required">*</span></label>
+          <textarea id="message" name="message" rows="5" placeholder="現在の状況・課題・依頼したいことをお知らせください" required></textarea>
+        </div>
+        <p class="form-note">※ このフォームはサンプルです。実際の送信機能は実装されていません。</p>
+        <button type="submit" class="btn btn--primary btn--wide">送信する</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-name">田所 雄太 / Yuta Tadokoro</p>
+      <p class="footer-role">フリーランスマーケター</p>
+      <nav class="footer-nav">
+        <a href="#about">プロフィール</a>
+        <a href="#services">対応業務</a>
+        <a href="#works">実績・数値</a>
+        <a href="#cases">ケーススタディ</a>
+        <a href="#contact">お問い合わせ</a>
+      </nav>
+      <p class="footer-copy"><small>&copy; 2025 Yuta Tadokoro. This is a sample portfolio site.</small></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

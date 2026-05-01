@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>中野 卓 | データアナリスト・BIエンジニア</title>
+  <meta name="description" content="データ分析・Looker Studio・BigQuery・Pythonでビジネスの意思決定を支援するフリーランスデータアナリスト">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="#top" class="logo">Taku Nakano <span class="logo-dot">·</span> <span class="logo-role">Data</span></a>
+        <button class="menu-btn" id="menuBtn" aria-label="メニューを開く" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="nav" id="nav" aria-hidden="true">
+          <ul>
+            <li><a href="#about">プロフィール</a></li>
+            <li><a href="#stack">スキル・ツール</a></li>
+            <li><a href="#works">実績</a></li>
+            <li><a href="#cases">ケーススタディ</a></li>
+            <li><a href="#contact" class="nav-cta">お問い合わせ</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-text-block">
+          <p class="hero-eyebrow">Data Analyst / BI Engineer</p>
+          <h1 class="hero-title">分析を、意思決定に<br>つながる形で見せる。</h1>
+          <p class="hero-lead">SQLとBIツールで散在するデータを整理し、誰でも読めるダッシュボードに変換する。BtoB SaaS・EC・小売チェーンでの分析実績をもとに、データドリブンな意思決定を支援します。</p>
+          <div class="hero-cta">
+            <a href="#cases" class="btn btn--primary">事例を見る</a>
+            <a href="#contact" class="btn btn--ghost">相談する</a>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="mock-dashboard">
+            <div class="mock-header">
+              <span class="mock-dot red"></span><span class="mock-dot yellow"></span><span class="mock-dot green"></span>
+              <span class="mock-title">Sales Dashboard</span>
+            </div>
+            <div class="mock-kpis">
+              <div class="mock-kpi"><span class="mock-kpi-n">¥28.4M</span><span class="mock-kpi-l">Total Revenue</span></div>
+              <div class="mock-kpi"><span class="mock-kpi-n">+18%</span><span class="mock-kpi-l">vs Prev Month</span></div>
+              <div class="mock-kpi"><span class="mock-kpi-n">1,248</span><span class="mock-kpi-l">Orders</span></div>
+            </div>
+            <div class="mock-chart">
+              <div class="mock-bar-group">
+                <div class="mock-bar" style="height:42%"></div>
+                <div class="mock-bar" style="height:65%"></div>
+                <div class="mock-bar" style="height:50%"></div>
+                <div class="mock-bar" style="height:80%"></div>
+                <div class="mock-bar" style="height:58%"></div>
+                <div class="mock-bar highlighted" style="height:100%"></div>
+              </div>
+              <div class="mock-line"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-label">About</p>
+        <h2 class="section-title">プロフィール</h2>
+      </div>
+      <div class="about-inner">
+        <div class="about-img reveal">
+          <div class="img-placeholder"><span>Photo</span></div>
+        </div>
+        <div class="about-body reveal" data-delay="1">
+          <p class="about-name">中野 卓<span class="about-name-en"> / Taku Nakano</span></p>
+          <p class="about-role">データアナリスト・BIエンジニア</p>
+          <p class="about-text">ITコンサルティングファーム・スタートアップのデータチームを経て、2022年よりフリーランスとして独立。BtoB SaaS・EC・小売チェーンのデータ基盤構築と分析ダッシュボード設計を中心に活動しています。</p>
+          <p class="about-text">「データを見るだけで終わらせない」をモットーに、分析結果が実際の打ち手につながる設計にこだわっています。BIツールの導入支援からデータチームの立ち上げ支援まで対応します。</p>
+          <div class="about-stats">
+            <div class="astat">
+              <span class="astat-n">6<small>年+</small></span>
+              <span class="astat-l">分析実務経験</span>
+            </div>
+            <div class="astat">
+              <span class="astat-n">25<small>社+</small></span>
+              <span class="astat-l">支援実績</span>
+            </div>
+            <div class="astat">
+              <span class="astat-n">50<small>件+</small></span>
+              <span class="astat-l">構築ダッシュボード</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stack -->
+  <section class="section section--light" id="stack">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-label">Skills &amp; Stack</p>
+        <h2 class="section-title">スキル・ツール</h2>
+      </div>
+      <div class="stack-grid">
+        <div class="stack-category reveal" data-delay="1">
+          <h3 class="stack-cat-title">Query / DB</h3>
+          <ul class="stack-list">
+            <li class="stack-badge stack-badge--primary">BigQuery</li>
+            <li class="stack-badge">PostgreSQL</li>
+            <li class="stack-badge">MySQL</li>
+            <li class="stack-badge stack-badge--primary">SQL（上級）</li>
+          </ul>
+        </div>
+        <div class="stack-category reveal" data-delay="2">
+          <h3 class="stack-cat-title">BI / Visualization</h3>
+          <ul class="stack-list">
+            <li class="stack-badge stack-badge--primary">Looker Studio</li>
+            <li class="stack-badge">Tableau</li>
+            <li class="stack-badge">Metabase</li>
+            <li class="stack-badge">Redash</li>
+          </ul>
+        </div>
+        <div class="stack-category reveal" data-delay="3">
+          <h3 class="stack-cat-title">Analytics / Programming</h3>
+          <ul class="stack-list">
+            <li class="stack-badge stack-badge--primary">Python（pandas, matplotlib）</li>
+            <li class="stack-badge stack-badge--primary">GA4</li>
+            <li class="stack-badge">R</li>
+            <li class="stack-badge">Jupyter</li>
+          </ul>
+        </div>
+        <div class="stack-category reveal" data-delay="1">
+          <h3 class="stack-cat-title">Data Pipeline / Infra</h3>
+          <ul class="stack-list">
+            <li class="stack-badge">dbt</li>
+            <li class="stack-badge">Airflow</li>
+            <li class="stack-badge">GCP</li>
+            <li class="stack-badge">Fivetran</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="services-grid reveal" style="margin-top: 5.6rem">
+        <div class="service-card">
+          <div class="service-icon-wrap"><span>📊</span></div>
+          <h3 class="service-name">分析ダッシュボード設計</h3>
+          <p class="service-desc">Looker Studio・Tableauを用いた、実際の意思決定に使える可視化ダッシュボードを設計・構築します。</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon-wrap"><span>🗄</span></div>
+          <h3 class="service-name">データ基盤構築</h3>
+          <p class="service-desc">BigQuery + dbt を中心としたデータウェアハウス・変換パイプラインの設計・実装を行います。</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon-wrap"><span>🔍</span></div>
+          <h3 class="service-name">アドホック分析</h3>
+          <p class="service-desc">ビジネス課題に対するSQLおよびPythonによる探索的データ分析。経営・プロダクト判断をデータで支援します。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section class="section" id="works">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-label">Works</p>
+        <h2 class="section-title">実績</h2>
+        <p class="section-desc">過去の支援内容から一部を紹介します。</p>
+      </div>
+      <div class="works-list">
+        <div class="work-row reveal">
+          <div class="work-row-left">
+            <span class="work-industry">EC / D2C</span>
+            <h3 class="work-row-title">顧客LTV・コホート分析ダッシュボード構築</h3>
+          </div>
+          <div class="work-row-right">
+            <span class="work-tool">BigQuery</span>
+            <span class="work-tool">Looker Studio</span>
+            <span class="work-tool">dbt</span>
+          </div>
+        </div>
+        <div class="work-row reveal">
+          <div class="work-row-left">
+            <span class="work-industry">BtoB SaaS</span>
+            <h3 class="work-row-title">ユーザー行動ログ分析・チャーン予測モデル構築</h3>
+          </div>
+          <div class="work-row-right">
+            <span class="work-tool">BigQuery</span>
+            <span class="work-tool">Python</span>
+            <span class="work-tool">GA4</span>
+          </div>
+        </div>
+        <div class="work-row reveal">
+          <div class="work-row-left">
+            <span class="work-industry">小売チェーン</span>
+            <h3 class="work-row-title">店舗別売上・在庫分析BIダッシュボード整備</h3>
+          </div>
+          <div class="work-row-right">
+            <span class="work-tool">Tableau</span>
+            <span class="work-tool">PostgreSQL</span>
+          </div>
+        </div>
+        <div class="work-row reveal">
+          <div class="work-row-left">
+            <span class="work-industry">HR Tech</span>
+            <h3 class="work-row-title">採用・人材データウェアハウス設計と日次レポート自動化</h3>
+          </div>
+          <div class="work-row-right">
+            <span class="work-tool">BigQuery</span>
+            <span class="work-tool">Airflow</span>
+            <span class="work-tool">Metabase</span>
+          </div>
+        </div>
+        <div class="work-row reveal">
+          <div class="work-row-left">
+            <span class="work-industry">マーケティング</span>
+            <h3 class="work-row-title">マルチチャネル広告アトリビューション分析</h3>
+          </div>
+          <div class="work-row-right">
+            <span class="work-tool">GA4</span>
+            <span class="work-tool">BigQuery</span>
+            <span class="work-tool">Looker Studio</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cases -->
+  <section class="section section--light" id="cases">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-label">Case Study</p>
+        <h2 class="section-title">ケーススタディ</h2>
+      </div>
+
+      <div class="case reveal">
+        <div class="case-label-row">
+          <span class="case-tag">小売チェーン</span>
+          <span class="case-num-label">Case 01</span>
+        </div>
+        <h3 class="case-title">売上分析ダッシュボードの整備と月次レポート自動化</h3>
+        <div class="case-body">
+          <dl class="case-meta-grid">
+            <div><dt>クライアント</dt><dd>全国50店舗展開の小売チェーン</dd></div>
+            <div><dt>課題</dt><dd>Excelで手動作成していた月次レポートを自動化したい</dd></div>
+            <div><dt>担当範囲</dt><dd>データ基盤設計・BigQuery構築・Looker Studioダッシュボード制作</dd></div>
+            <div><dt>期間</dt><dd>3ヶ月</dd></div>
+          </dl>
+          <div class="case-two-col">
+            <div>
+              <h4 class="case-section-title">背景と課題</h4>
+              <p class="case-body-text">各店舗のPOSデータ・在庫データ・顧客データが別々のシステムに分散していた。月次レポートは本部スタッフが毎月2〜3日かけてExcelで手作業集計しており、データの鮮度も低く、経営判断が遅れていた。「どの店舗が伸びていて、なぜ伸びているか」が即座にわからない状態だった。</p>
+              <h4 class="case-section-title">アプローチ</h4>
+              <p class="case-body-text">各ソースからBigQueryへのデータ統合パイプラインをFivetranで構築。dbtで変換・マート設計を行い、Looker Studioで店舗別・カテゴリ別・期間比較の分析ダッシュボードを作成した。レポートはデイリー自動更新にし、経営会議前の確認作業をゼロにした。</p>
+            </div>
+            <div class="case-dashboard-mock">
+              <div class="dash-mock-inner">
+                <div class="dash-title">Store Performance</div>
+                <div class="dash-mini-kpis">
+                  <div class="dash-kpi"><span>¥182M</span><small>Revenue</small></div>
+                  <div class="dash-kpi accent"><span>+12%</span><small>vs Last Month</small></div>
+                </div>
+                <div class="dash-mini-bars">
+                  <div class="dash-mini-bar" style="--h:60%"><span>渋谷</span></div>
+                  <div class="dash-mini-bar" style="--h:85%"><span>新宿</span></div>
+                  <div class="dash-mini-bar" style="--h:40%"><span>池袋</span></div>
+                  <div class="dash-mini-bar accent" style="--h:100%"><span>銀座</span></div>
+                  <div class="dash-mini-bar" style="--h:55%"><span>品川</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="case-results">
+            <div class="result-card">
+              <span class="result-n">▼ 3日</span>
+              <span class="result-l">レポート作業時間 ゼロに</span>
+            </div>
+            <div class="result-card">
+              <span class="result-n">日次</span>
+              <span class="result-l">データ更新（月次→日次）</span>
+            </div>
+            <div class="result-card">
+              <span class="result-n">50店舗</span>
+              <span class="result-l">一元管理を実現</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="case reveal">
+        <div class="case-label-row">
+          <span class="case-tag">BtoB SaaS</span>
+          <span class="case-num-label">Case 02</span>
+        </div>
+        <h3 class="case-title">ユーザー離脱分析とチャーン予測モデルによる解約率改善</h3>
+        <div class="case-body">
+          <dl class="case-meta-grid">
+            <div><dt>クライアント</dt><dd>中小企業向けSaaS（MAU 8,000）</dd></div>
+            <div><dt>課題</dt><dd>月次チャーン率が3%前後で高止まり、原因が不明</dd></div>
+            <div><dt>担当範囲</dt><dd>行動ログ分析・チャーン予測モデル構築・CX改善提案</dd></div>
+            <div><dt>期間</dt><dd>4ヶ月</dd></div>
+          </dl>
+          <div class="case-two-col">
+            <div>
+              <h4 class="case-section-title">背景と課題</h4>
+              <p class="case-body-text">チャーンしたユーザーへのアンケートは実施していたが、定性情報のみで優先度が定まらない状態。行動ログはBigQueryに蓄積されていたものの、ほぼ未活用だった。CSチームは感覚的に「使ってない=解約リスク」とは認識していたが、どの指標を閾値にすればよいか基準がなかった。</p>
+              <h4 class="case-section-title">アプローチ</h4>
+              <p class="case-body-text">過去24ヶ月の行動ログを分析し、「ログイン頻度」「コア機能の利用有無」「サポート問い合わせ数」の3指標が解約に強く相関することを発見。Pythonでロジスティック回帰モデルを構築し、週次で解約リスクスコアを算出してCRMに連携。スコアが高いユーザーを自動でCSアラートするフローを設計した。</p>
+            </div>
+            <div>
+              <div class="code-block">
+                <div class="code-header"><span>churn_score.py</span></div>
+                <pre class="code-body"><code># チャーンリスクスコア計算
+features = [
+  'login_freq_7d',
+  'core_feature_used',
+  'support_tickets'
+]
+model.predict_proba(
+  user_df[features]
+)[:, 1]</code></pre>
+              </div>
+            </div>
+          </div>
+          <div class="case-results">
+            <div class="result-card">
+              <span class="result-n">-1.2pt</span>
+              <span class="result-l">月次チャーン率改善（3.1%→1.9%）</span>
+            </div>
+            <div class="result-card">
+              <span class="result-n">週次</span>
+              <span class="result-l">リスクスコア自動算出・連携</span>
+            </div>
+            <div class="result-card">
+              <span class="result-n">+28%</span>
+              <span class="result-l">CS介入後の継続率向上</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-label">Contact</p>
+        <h2 class="section-title">お問い合わせ</h2>
+        <p class="section-desc">データ基盤・分析・BI構築のご相談、お気軽にどうぞ。<br>2営業日以内に返信します。</p>
+      </div>
+      <form class="contact-form reveal" onsubmit="handleSubmit(event)">
+        <div class="form-group">
+          <label for="name">お名前 <span class="required">*</span></label>
+          <input type="text" id="name" name="name" placeholder="山田 太郎" required>
+        </div>
+        <div class="form-group">
+          <label for="company">会社名</label>
+          <input type="text" id="company" name="company" placeholder="株式会社〇〇">
+        </div>
+        <div class="form-group">
+          <label for="email">メールアドレス <span class="required">*</span></label>
+          <input type="email" id="email" name="email" placeholder="example@company.com" required>
+        </div>
+        <div class="form-group">
+          <label for="stack">現在のデータ環境（任意）</label>
+          <input type="text" id="stack" name="stack" placeholder="例: Spreadsheet中心 / BigQuery導入済み / Tableau利用中">
+        </div>
+        <div class="form-group">
+          <label for="message">ご相談内容 <span class="required">*</span></label>
+          <textarea id="message" name="message" rows="6" placeholder="データの現状・課題・やりたいことをお知らせください" required></textarea>
+        </div>
+        <p class="form-note">※ このフォームはサンプルです。実際の送信機能は実装されていません。</p>
+        <button type="submit" class="btn btn--primary btn--wide">送信する</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-name">中野 卓 / Taku Nakano</p>
+      <p class="footer-role">データアナリスト・BIエンジニア</p>
+      <nav class="footer-nav">
+        <a href="#about">プロフィール</a>
+        <a href="#stack">スキル・ツール</a>
+        <a href="#works">実績</a>
+        <a href="#cases">ケーススタディ</a>
+        <a href="#contact">お問い合わせ</a>
+      </nav>
+      <p class="footer-copy"><small>&copy; 2025 Taku Nakano. This is a sample portfolio site.</small></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

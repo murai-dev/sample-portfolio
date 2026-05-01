@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>橘 颯 | フォトグラファー・ビデオグラファー</title>
+  <meta name="description" content="物撮り・人物撮影・短尺動画まで対応するフォトグラファー＆ビデオグラファー">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="#top" class="logo">Satsu Tachibana</a>
+        <button class="menu-btn" id="menuBtn" aria-label="メニューを開く" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="nav" id="nav" aria-hidden="true">
+          <ul>
+            <li><a href="#gallery">作品</a></li>
+            <li><a href="#about">プロフィール</a></li>
+            <li><a href="#services">制作範囲</a></li>
+            <li><a href="#cases">ケーススタディ</a></li>
+            <li><a href="#contact" class="nav-cta">依頼する</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="hero-bg">
+      <div class="hero-img-placeholder"></div>
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="hero-inner">
+        <p class="hero-eyebrow reveal">Photographer &amp; Videographer</p>
+        <h1 class="hero-title reveal" data-delay="1">作品の空気感まで<br>設計する。</h1>
+        <p class="hero-lead reveal" data-delay="2">見た瞬間に伝わる世界観を、撮影と編集で形にします。<br>商品、人物、動画。用途に合わせて印象をつくる表現設計。</p>
+        <div class="hero-cta reveal" data-delay="3">
+          <a href="#gallery" class="btn btn--primary">作品を見る</a>
+          <a href="#contact" class="btn btn--ghost">依頼・相談する</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll" aria-hidden="true"><span>SCROLL</span><i></i></div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="section" id="gallery">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-label reveal">Gallery</span>
+        <h2 class="section-title reveal" data-delay="1">作品</h2>
+      </div>
+      <div class="gallery-filter reveal" data-delay="2">
+        <button class="filter-btn is-active" data-filter="all">ALL</button>
+        <button class="filter-btn" data-filter="product">PRODUCT</button>
+        <button class="filter-btn" data-filter="portrait">PORTRAIT</button>
+        <button class="filter-btn" data-filter="video">VIDEO</button>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item gallery-item--wide reveal" data-cat="product">
+          <div class="gallery-thumb">
+            <span class="thumb-label">Product / Skincare 01</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-delay="1" data-cat="portrait">
+          <div class="gallery-thumb">
+            <span class="thumb-label">Portrait / Corporate 01</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-delay="2" data-cat="product">
+          <div class="gallery-thumb">
+            <span class="thumb-label">Product / Food 01</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-cat="video">
+          <div class="gallery-thumb gallery-thumb--video">
+            <span class="play-icon" aria-hidden="true">▶</span>
+            <span class="thumb-label">Video / Brand 01</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-delay="1" data-cat="portrait">
+          <div class="gallery-thumb">
+            <span class="thumb-label">Portrait / Hiring 01</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-delay="2" data-cat="product">
+          <div class="gallery-thumb">
+            <span class="thumb-label">Product / Apparel 01</span>
+          </div>
+        </div>
+        <div class="gallery-item gallery-item--wide reveal" data-cat="portrait">
+          <div class="gallery-thumb">
+            <span class="thumb-label">Portrait / Event 01</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-delay="1" data-cat="video">
+          <div class="gallery-thumb gallery-thumb--video">
+            <span class="play-icon" aria-hidden="true">▶</span>
+            <span class="thumb-label">Video / SNS 01</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-delay="2" data-cat="product">
+          <div class="gallery-thumb">
+            <span class="thumb-label">Product / Cosmetics 02</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-cat="portrait">
+          <div class="gallery-thumb">
+            <span class="thumb-label">Portrait / Profile 01</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-delay="1" data-cat="product">
+          <div class="gallery-thumb">
+            <span class="thumb-label">Product / Interior 01</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-delay="2" data-cat="video">
+          <div class="gallery-thumb gallery-thumb--video">
+            <span class="play-icon" aria-hidden="true">▶</span>
+            <span class="thumb-label">Video / Recruit 01</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section section--dark-soft" id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-label reveal">About</span>
+        <h2 class="section-title reveal" data-delay="1">プロフィール</h2>
+      </div>
+      <div class="about-inner">
+        <div class="about-img reveal">
+          <div class="img-placeholder"><span>Photo</span></div>
+        </div>
+        <div class="about-body reveal" data-delay="1">
+          <p class="about-name">橘 颯<span class="about-name-en"> / Satsu Tachibana</span></p>
+          <p class="about-role">Photographer &amp; Videographer</p>
+          <p class="about-text">東京・大阪を拠点に活動するフォトグラファー兼ビデオグラファー。スタジオワークとロケーション撮影の双方に対応し、物撮り・人物撮影・ショート動画制作を主軸に、ブランドの世界観を視覚的に表現することを得意とします。</p>
+          <p class="about-text">「最初の1秒で空気感を伝える」をコンセプトに、ビジュアルの印象設計から撮影・編集・納品まで一貫して担当します。</p>
+          <ul class="about-stats">
+            <li>
+              <span class="astat-n">7<small>年+</small></span>
+              <span class="astat-l">経験年数</span>
+            </li>
+            <li>
+              <span class="astat-n">150<small>+</small></span>
+              <span class="astat-l">制作案件</span>
+            </li>
+            <li>
+              <span class="astat-n">50<small>+</small></span>
+              <span class="astat-l">取引ブランド</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-label reveal">Services</span>
+        <h2 class="section-title reveal" data-delay="1">制作範囲</h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <span class="service-cat">PRODUCT</span>
+          <h3 class="service-name">商品撮影</h3>
+          <p class="service-desc">スタジオでの物撮りからロケーション撮影まで対応。EC、カタログ、SNS広告用途に合わせたアングル・ライティングで商品価値を引き出します。</p>
+          <ul class="service-tags">
+            <li>EC商品</li><li>コスメ・スキンケア</li><li>食品</li><li>アパレル</li><li>インテリア</li>
+          </ul>
+        </div>
+        <div class="service-card reveal" data-delay="1">
+          <span class="service-cat">PORTRAIT</span>
+          <h3 class="service-name">人物撮影</h3>
+          <p class="service-desc">ブランドイメージに合った表情・空気感を引き出す人物撮影。採用広報・SNS・インタビュー記事など多様な用途に対応します。</p>
+          <ul class="service-tags">
+            <li>採用広報</li><li>ビジネスプロフィール</li><li>イベント</li><li>ブランドモデル</li>
+          </ul>
+        </div>
+        <div class="service-card reveal" data-delay="2">
+          <span class="service-cat">VIDEO</span>
+          <h3 class="service-name">映像制作</h3>
+          <p class="service-desc">ショート動画から採用動画・ブランドムービーまで対応。撮影から編集・テロップ・BGM選定まで一括して担当します。</p>
+          <ul class="service-tags">
+            <li>SNSリール</li><li>採用動画</li><li>ブランドムービー</li><li>商品紹介動画</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="section section--dark-soft" id="process">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-label reveal">Process</span>
+        <h2 class="section-title reveal" data-delay="1">制作の流れ</h2>
+      </div>
+      <div class="process-grid">
+        <div class="process-card reveal">
+          <span class="process-num">01</span>
+          <h3 class="process-name">ヒアリング</h3>
+          <p class="process-desc">ブランドイメージ・用途・ターゲット層・参考ビジュアルを確認してイメージを共有します。</p>
+        </div>
+        <div class="process-card reveal" data-delay="1">
+          <span class="process-num">02</span>
+          <h3 class="process-name">撮影プラン設計</h3>
+          <p class="process-desc">コンセプト・ライティング・ロケーション・スタイリング方針を決定し、撮影日程を調整します。</p>
+        </div>
+        <div class="process-card reveal" data-delay="2">
+          <span class="process-num">03</span>
+          <h3 class="process-name">撮影</h3>
+          <p class="process-desc">確定したプランに基づいて撮影。当日のアングル・演出調整に柔軟に対応します。</p>
+        </div>
+        <div class="process-card reveal" data-delay="1">
+          <span class="process-num">04</span>
+          <h3 class="process-name">編集・仕上げ</h3>
+          <p class="process-desc">カラーグレーディング・レタッチ・動画編集を行い、用途に合わせたフォーマットで納品します。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Case Studies -->
+  <section class="section" id="cases">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-label reveal">Case Study</span>
+        <h2 class="section-title reveal" data-delay="1">ケーススタディ</h2>
+      </div>
+
+      <div class="case reveal">
+        <div class="case-visual">
+          <div class="case-img-placeholder">
+            <span>D2Cスキンケアブランド 商品撮影</span>
+          </div>
+        </div>
+        <div class="case-content">
+          <span class="case-cat">PRODUCT</span>
+          <span class="case-num-label">Case 01</span>
+          <h3 class="case-title">D2Cスキンケアブランドのブランドイメージ統一撮影</h3>
+          <dl class="case-meta">
+            <div><dt>クライアント</dt><dd>D2Cスキンケアブランド</dd></div>
+            <div><dt>用途</dt><dd>EC / Instagram / 広告バナー</dd></div>
+            <div><dt>担当</dt><dd>撮影設計・スタジオ撮影・レタッチ</dd></div>
+            <div><dt>納品点数</dt><dd>静止画 42点</dd></div>
+          </dl>
+          <div class="case-block">
+            <h4>課題</h4>
+            <p>既存の商品画像がバラバラなトーンで統一感がなく、ブランドの世界観がInstagramや広告で伝わりにくい状態だった。</p>
+          </div>
+          <div class="case-block">
+            <h4>アプローチ</h4>
+            <p>ブランドのターゲット層（30代女性・ナチュラル志向）に合わせ、白背景×自然光テイストをベースに設計。テクスチャ素材・グリーン・石などの小道具でライフスタイル感を加えた。全カットをLightroomプリセットで統一し、トーンの一貫性を担保した。</p>
+          </div>
+          <ul class="case-results">
+            <li><span class="result-num">+34%</span><span class="result-label">Instagram エンゲージメント率</span></li>
+            <li><span class="result-num">+18%</span><span class="result-label">EC 商品ページ CVR</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="case case--reverse reveal" data-delay="1">
+        <div class="case-visual">
+          <div class="case-img-placeholder">
+            <span>テックスタートアップ 採用動画</span>
+          </div>
+        </div>
+        <div class="case-content">
+          <span class="case-cat">VIDEO</span>
+          <span class="case-num-label">Case 02</span>
+          <h3 class="case-title">テックスタートアップの採用ブランディング動画制作</h3>
+          <dl class="case-meta">
+            <div><dt>クライアント</dt><dd>SaaS系スタートアップ（従業員80名）</dd></div>
+            <div><dt>用途</dt><dd>採用サイト / YouTube / SNS</dd></div>
+            <div><dt>担当</dt><dd>構成設計・撮影・編集・テロップ</dd></div>
+            <div><dt>納品本数</dt><dd>メイン動画1本（3分）＋ 縦型ショート3本</dd></div>
+          </dl>
+          <div class="case-block">
+            <h4>課題</h4>
+            <p>採用サイトに文字情報しかなく、会社の雰囲気や働く人の顔が候補者に伝わっていなかった。内定承諾率の向上と採用媒体の差別化が目的。</p>
+          </div>
+          <div class="case-block">
+            <h4>アプローチ</h4>
+            <p>社員へのインタビュー映像と職場のbロール映像を組み合わせ、「仕事のリアル」が伝わる構成を設計。1本のメイン動画に加え、SNS用の短尺バージョンも制作し、各媒体の視聴習慣に合わせてカットした。</p>
+          </div>
+          <ul class="case-results">
+            <li><span class="result-num">+42%</span><span class="result-label">採用サイト 応募数</span></li>
+            <li><span class="result-num">好評</span><span class="result-label">エージェントからの評価向上</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section section--dark-soft" id="contact">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-label reveal">Contact</span>
+        <h2 class="section-title reveal" data-delay="1">依頼・ご相談</h2>
+        <p class="section-desc reveal" data-delay="2">撮影・映像制作のご依頼やお見積もり依頼など、まずはお気軽にご連絡ください。</p>
+      </div>
+      <form class="contact-form reveal" data-delay="1" onsubmit="handleSubmit(event)">
+        <div class="form-group">
+          <label for="name">お名前 <span class="required">*</span></label>
+          <input type="text" id="name" name="name" placeholder="山田 太郎" required>
+        </div>
+        <div class="form-group">
+          <label for="company">会社名・ブランド名</label>
+          <input type="text" id="company" name="company" placeholder="株式会社〇〇">
+        </div>
+        <div class="form-group">
+          <label for="email">メールアドレス <span class="required">*</span></label>
+          <input type="email" id="email" name="email" placeholder="example@brand.com" required>
+        </div>
+        <div class="form-group">
+          <label for="type">依頼内容</label>
+          <select id="type" name="type">
+            <option value="">選択してください</option>
+            <option>商品撮影（スタジオ）</option>
+            <option>商品撮影（ロケーション）</option>
+            <option>人物撮影</option>
+            <option>動画制作（SNS向け）</option>
+            <option>動画制作（採用・ブランド）</option>
+            <option>その他・まず相談したい</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">ご相談内容 <span class="required">*</span></label>
+          <textarea id="message" name="message" rows="5" placeholder="撮影内容・用途・希望納期・参考イメージなどをご記入ください" required></textarea>
+        </div>
+        <p class="form-note">※ このフォームはデモ用のサンプルです。送信機能は実装されていません。</p>
+        <button type="submit" class="btn btn--primary btn--wide">送信する</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-name">橘 颯 / Satsu Tachibana</p>
+      <p class="footer-role">Photographer &amp; Videographer</p>
+      <nav class="footer-nav" aria-label="フッターナビゲーション">
+        <a href="#gallery">作品</a>
+        <a href="#about">プロフィール</a>
+        <a href="#services">制作範囲</a>
+        <a href="#cases">ケーススタディ</a>
+        <a href="#contact">依頼する</a>
+      </nav>
+      <p class="footer-copy"><small>&copy; 2025 Satsu Tachibana. This is a sample portfolio site.</small></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
